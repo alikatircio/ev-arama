@@ -2238,5 +2238,21 @@
     "location": "70599 Plieningen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/485fca9d-fbd2-42dd-970e-1c6d255f45bb?rule=$_2.AUTO",
     "firstSeenAt": "2026-11-26T19:57:14.389Z"
+  },
+  {
+    "id": "kleinanzeigen:3584327584",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3584327584",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/hell-und-hochwertig-in-filderstadt-mit-garten/3584327584-203-8892",
+    "title": "HELL UND HOCHWERTIG IN FILDERSTADT, MIT GARTEN",
+    "titleTr": "FILDERSTADT'TA AYDINLIK VE KALİTELİ, BAHÇELİ",
+    "price": "1.900 €",
+    "priceCold": null,
+    "priceWarm": "2.300 €",
+    "facts": "117 m² · 4 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/57113888-9324-49c7-ad21-7f30b1e386f9?rule=$_2.AUTO",
+    "firstSeenAt": "2026-11-28T18:38:10.667Z"
   }
 ]
