@@ -2254,5 +2254,37 @@
     "location": "70794 Filderstadt",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/57/57113888-9324-49c7-ad21-7f30b1e386f9?rule=$_2.AUTO",
     "firstSeenAt": "2026-11-28T18:38:10.667Z"
+  },
+  {
+    "id": "kleinanzeigen:3585440184",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3585440184",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/schoene-helle-3-zimmerwohnung-in-filderstadt/3585440184-203-8892",
+    "title": "Schöne helle 3-Zimmerwohnung in Filderstadt",
+    "titleTr": "Filderstadt'ta güzel ve aydınlık 3 odalı daire",
+    "price": "800 €",
+    "priceCold": null,
+    "priceWarm": "1.000 €",
+    "facts": "60 m² · 3 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/0781f76b-2e20-430a-a732-803e75181c1b?rule=$_2.AUTO",
+    "firstSeenAt": "2026-11-29T18:58:44.963Z"
+  },
+  {
+    "id": "kleinanzeigen:3585588796",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3585588796",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/93-m2-3-zimmer-21-m2-hobbyraum/3585588796-203-8453",
+    "title": "93 m2  3 Zimmer +21 m2 Hobbyraum",
+    "titleTr": "93 m²  3 oda + 21 m² hobi odası",
+    "price": "1.500 €",
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "93 m² · 3 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdb21e0f-2b50-4ad5-adf5-835d039c1adb?rule=$_2.AUTO",
+    "firstSeenAt": "2026-11-29T18:58:44.963Z"
   }
 ]
