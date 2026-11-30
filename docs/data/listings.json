@@ -2286,5 +2286,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cd/cdb21e0f-2b50-4ad5-adf5-835d039c1adb?rule=$_2.AUTO",
     "firstSeenAt": "2026-11-29T18:58:44.963Z"
+  },
+  {
+    "id": "kleinanzeigen:3586488616",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3586488616",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/3-zimmerwohnung/3586488616-203-8453",
+    "title": "3-Zimmerwohnung",
+    "titleTr": "3 odalı daire",
+    "price": "1.100 €",
+    "priceCold": null,
+    "priceWarm": "1.450 €",
+    "facts": "71 m² · 3 Zi. · Online-Besichtigung",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/928e85ae-5f5a-4f94-a6bc-31c068542b0e?rule=$_2.AUTO",
+    "firstSeenAt": "2026-11-30T23:53:08.571Z"
   }
 ]
