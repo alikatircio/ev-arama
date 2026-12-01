@@ -2302,5 +2302,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/92/928e85ae-5f5a-4f94-a6bc-31c068542b0e?rule=$_2.AUTO",
     "firstSeenAt": "2026-11-30T23:53:08.571Z"
+  },
+  {
+    "id": "kleinanzeigen:3587357631",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3587357631",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/grosszuegige-dachgeschosswohnung-mit-toller-ausstattung-und-idealer-nahversorgung/3587357631-203-29794",
+    "title": "Großzügige Dachgeschosswohnung mit toller Ausstattung und idealer Nahversorgung",
+    "titleTr": "Harika donanıma sahip, ferah bir çatı katı dairesi ve ideal bir yerel hizmet ağı",
+    "price": "1.315 €",
+    "priceCold": null,
+    "priceWarm": "1.602 €",
+    "facts": "85,48 m² · 3 Zi.",
+    "location": "70565 Fasanenhof",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7bcbda4-84a7-49e2-a67f-20751f967af4?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-01T11:20:11.394Z"
   }
 ]
