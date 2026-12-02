@@ -2318,5 +2318,37 @@
     "location": "70565 Fasanenhof",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a7/a7bcbda4-84a7-49e2-a67f-20751f967af4?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-01T11:20:11.394Z"
+  },
+  {
+    "id": "kleinanzeigen:3588062211",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3588062211",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/-neubau-3-zimmer-wohnung-in-filderstadt-bernhausen/3588062211-203-8892",
+    "title": "***Neubau*** 3-Zimmer-Wohnung in Filderstadt-Bernhausen",
+    "titleTr": "***Yeni İnşaat*** Filderstadt-Bernhausen'da 3 odalı daire",
+    "price": "1.190 €",
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "67 m² · 3 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/25/2546e074-da3a-45d4-ac07-af91e179f164?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-02T08:24:45.297Z"
+  },
+  {
+    "id": "kleinanzeigen:3588084505",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3588084505",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-frei-in-kernsanierter-3er-wg-in-stuttgart-fasanenhof/3588084505-203-9302",
+    "title": "1 Zimmer frei in kernsanierter 3er-WG in Stuttgart-Fasanenhof",
+    "titleTr": "Stuttgart-Fasanenhof'ta tamamen yenilenmiş 3 kişilik ortak dairede 1 oda boş",
+    "price": "500 €",
+    "priceCold": null,
+    "priceWarm": "500 €",
+    "facts": "10 m² · 4 Zi. · Online-Besichtigung",
+    "location": "70565 Möhringen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a9941d96-4bbc-497c-87e4-1f93e5d69b71?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-02T08:24:45.297Z"
   }
 ]
