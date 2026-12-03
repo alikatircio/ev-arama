@@ -2350,5 +2350,21 @@
     "location": "70565 Möhringen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a9/a9941d96-4bbc-497c-87e4-1f93e5d69b71?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-02T08:24:45.297Z"
+  },
+  {
+    "id": "kleinanzeigen:3589568054",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3589568054",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-wohnung-mit-balkon/3589568054-203-8453",
+    "title": "3-Zimmer-Wohnung mit Balkon",
+    "titleTr": "Balkonlu 3 odalı daire",
+    "price": "1.050 €",
+    "priceCold": null,
+    "priceWarm": "1.364 €",
+    "facts": "74,20 m² · 3 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b947475-998d-4a76-bf6c-5b9dcbb5d369?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-03T21:54:01.988Z"
   }
 ]
