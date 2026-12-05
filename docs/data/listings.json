@@ -2366,5 +2366,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b947475-998d-4a76-bf6c-5b9dcbb5d369?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-03T21:54:01.988Z"
+  },
+  {
+    "id": "kleinanzeigen:3591298482",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3591298482",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-4-zimmer-wohnung-mit-1-grosse-terrasse-2-balkon/3591298482-203-8453",
+    "title": "Helle 4-Zimmer-Wohnung mit 1 grosse Terrasse, 2 Balkon",
+    "titleTr": "1 büyük teras ve 2 balkonu olan aydınlık 4 odalı daire",
+    "price": "1.950 €",
+    "priceCold": null,
+    "priceWarm": "1.950 €",
+    "facts": "115 m² · 4 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f48285b-057c-4153-aa40-30b49736e0b1?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-05T19:01:47.379Z"
   }
 ]
