@@ -2382,5 +2382,37 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0f/0f48285b-057c-4153-aa40-30b49736e0b1?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-05T19:01:47.379Z"
+  },
+  {
+    "id": "kleinanzeigen:3591401956",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3591401956",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-3-5-zimmer-mit-suedbalkon-in-filderstadt-bernhausen/3591401956-203-8892",
+    "title": "Helle 3,5 Zimmer mit Südbalkon in Filderstadt Bernhausen",
+    "titleTr": "Filderstadt Bernhausen'da güney cepheli balkonlu aydınlık 3,5 odalı daire",
+    "price": "1.525 €",
+    "priceCold": null,
+    "priceWarm": "1.525 €",
+    "facts": "77 m² · 3,5 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cf5be05b-6ebc-499d-bd7f-d7a30892e4d7?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-06T03:36:31.323Z"
+  },
+  {
+    "id": "kleinanzeigen:3591466821",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3591466821",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-moderne-3-zimmer-wohnung-mit-hohen-decken-in-leinfelden/3591466821-203-8453",
+    "title": "Helle, moderne 3 Zimmer Wohnung mit hohen Decken in Leinfelden",
+    "titleTr": "Leinfelden’de yüksek tavanlı, aydınlık ve modern 3 odalı daire",
+    "price": "1.440 €",
+    "priceCold": null,
+    "priceWarm": "1.440 €",
+    "facts": "65 m² · 3 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1ae8efe2-801a-4265-976d-b521f4573bdd?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-06T03:36:31.323Z"
   }
 ]
