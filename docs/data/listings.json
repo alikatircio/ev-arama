@@ -2430,5 +2430,37 @@
     "location": "70794 Filderstadt",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8c0a24f-8c88-488a-9cd5-0c8b40e90414?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-08T00:14:55.126Z"
+  },
+  {
+    "id": "kleinanzeigen:3593818050",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3593818050",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/neu-renovierte-3-zimmerwohnung-in-ruhiger-lage/3593818050-203-9602",
+    "title": "Neu renovierte 3-Zimmerwohnung in ruhiger Lage",
+    "titleTr": "Sakin bir bölgede bulunan, yeni yenilenmiş 3 odalı daire",
+    "price": "1.100 €",
+    "priceCold": null,
+    "priceWarm": "1.280 €",
+    "facts": "65 m² · 3 Zi.",
+    "location": "70599 Plieningen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/80cb9157-5d52-40a2-84e5-0b06239e54ce?rule=$_1.AUTO",
+    "firstSeenAt": "2026-12-08T22:11:03.961Z"
+  },
+  {
+    "id": "kleinanzeigen:3594064193",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3594064193",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/4-zimmer-wohnung-in-echterdingen/3594064193-203-8453",
+    "title": "4 Zimmer Wohnung in Echterdingen",
+    "titleTr": "Echterdingen'de 4 odalı daire",
+    "price": "2.000 €",
+    "priceCold": null,
+    "priceWarm": "2.000 €",
+    "facts": "109 m² · 4 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7ab2fdb4-f2fa-42ae-ac5b-394b6549fd3c?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-08T22:11:03.961Z"
   }
 ]
