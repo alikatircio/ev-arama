@@ -2414,5 +2414,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1a/1ae8efe2-801a-4265-976d-b521f4573bdd?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-06T03:36:31.323Z"
+  },
+  {
+    "id": "kleinanzeigen:3592957477",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3592957477",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/dg-mais-wohnung-filderstadt-bernhausen-95m-zum-wohlfuehlen/3592957477-203-8892",
+    "title": "DG-Mais.-Wohnung Filderstadt Bernhausen 95m²zum wohlfühlen",
+    "titleTr": "DG-Mais.-Filderstadt Bernhausen'daki 95 m²'lik konforlu daire",
+    "price": "1.250 €",
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "95 m² · 3 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e8/e8c0a24f-8c88-488a-9cd5-0c8b40e90414?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-08T00:14:55.126Z"
   }
 ]
