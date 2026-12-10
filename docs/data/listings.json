@@ -2462,5 +2462,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7ab2fdb4-f2fa-42ae-ac5b-394b6549fd3c?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-08T22:11:03.961Z"
+  },
+  {
+    "id": "kleinanzeigen:3594993904",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3594993904",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-3-5-zimmer-mit-suedbalkon-in-filderstadt-bernhausen/3594993904-203-8892",
+    "title": "Helle 3,5 Zimmer mit Südbalkon in Filderstadt Bernhausen",
+    "titleTr": "Filderstadt Bernhausen'da güney cepheli balkonlu aydınlık 3,5 odalı daire",
+    "price": "1.525 €",
+    "priceCold": null,
+    "priceWarm": "1.525 €",
+    "facts": "77 m² · 3,5 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/599f8359-f8dd-4131-8780-7613c6e2d265?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-10T01:15:09.329Z"
   }
 ]
