@@ -2478,5 +2478,21 @@
     "location": "70794 Filderstadt",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/599f8359-f8dd-4131-8780-7613c6e2d265?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-10T01:15:09.329Z"
+  },
+  {
+    "id": "kleinanzeigen:3596540410",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3596540410",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/3-5-zimmer-wohnung-stuttgart-fasanenhof-zu-vermieten/3596540410-203-9302",
+    "title": "3,5 Zimmer Wohnung Stuttgart-Fasanenhof zu Vermieten",
+    "titleTr": "Stuttgart-Fasanenhof'ta 3,5 odalı daire kiralık",
+    "price": "1.150 €",
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "80 m² · 3,5 Zi.",
+    "location": "70565 Möhringen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/663a4287-4ed2-4966-b9b2-6e9029562a3f?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-12T03:55:26.333Z"
   }
 ]
