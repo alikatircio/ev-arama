@@ -2494,5 +2494,37 @@
     "location": "70565 Möhringen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/66/663a4287-4ed2-4966-b9b2-6e9029562a3f?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-12T03:55:26.333Z"
+  },
+  {
+    "id": "kleinanzeigen:3598481503",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3598481503",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-3-1-2-zimmer-mit-balkon-und-stellplatz-zu-vermieten/3598481503-203-8892",
+    "title": "Helle 3 1/2 Zimmer mit Balkon und Stellplatz  zu Vermieten",
+    "titleTr": "Balkonlu ve park yeri bulunan aydınlık 3 1/2 odalı daire kiralık",
+    "price": "1.580 €",
+    "priceCold": null,
+    "priceWarm": "1.580 €",
+    "facts": "76,50 m² · 3 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9a/9a1949e4-72d5-4b68-a4c8-56d571d567fd?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-14T02:18:30.810Z"
+  },
+  {
+    "id": "kleinanzeigen:3597935672",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3597935672",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-altbauwohnung/3597935672-203-8453",
+    "title": "3 Zimmer Altbauwohnung",
+    "titleTr": "3 odalı eski bir apartman dairesi",
+    "price": "850 €",
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "75 m² · 3 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/498440c0-50c3-4a2b-a9ec-ee9a63e329de?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-14T02:18:30.810Z"
   }
 ]
