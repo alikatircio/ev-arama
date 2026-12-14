@@ -2526,5 +2526,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/49/498440c0-50c3-4a2b-a9ec-ee9a63e329de?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-14T02:18:30.810Z"
+  },
+  {
+    "id": "kleinanzeigen:3598991403",
+    "site": "kleinanzeigen",
+    "searchId": "s1790098150311",
+    "externalId": "3598991403",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-ueber-den-daechern-von-plieningen-4-zimmer-maisonette/3598991403-203-9602",
+    "title": "Erstbezug über den Dächern von Plieningen – 4-Zimmer Maisonette",
+    "titleTr": "Plieningen'in çatılarının üzerinde ilk kez yerleşim – 4 odalı dubleks daire",
+    "price": null,
+    "priceCold": null,
+    "priceWarm": "2.450 €",
+    "facts": "90 m² · 4 Zi. · Online-Besichtigung",
+    "location": "70599 Plieningen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d0846b9d-5f7c-47f0-a77b-c661d814186b?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-14T10:20:20.770Z"
   }
 ]
