@@ -2542,5 +2542,21 @@
     "location": "70599 Plieningen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d0/d0846b9d-5f7c-47f0-a77b-c661d814186b?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-14T10:20:20.770Z"
+  },
+  {
+    "id": "kleinanzeigen:3601342578",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3601342578",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/erstbezug-nach-kernsanierung-in-zentraler-lage/3601342578-203-8453",
+    "title": "ERSTBEZUG NACH KERNSANIERUNG IN ZENTRALER LAGE",
+    "titleTr": "MERKEZİ BİR KONUMDA, TAMAMEN YENİLENMİŞ BİR DAİREYE İLK TAŞINMA",
+    "price": "1.600 €",
+    "priceCold": null,
+    "priceWarm": "2.000 €",
+    "facts": "103 m² · 4 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bbadaa36-96ac-4f4f-95fa-66dd5a0e7a79?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-17T17:02:35.873Z"
   }
 ]
