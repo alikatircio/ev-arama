@@ -2558,5 +2558,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bb/bbadaa36-96ac-4f4f-95fa-66dd5a0e7a79?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-17T17:02:35.873Z"
+  },
+  {
+    "id": "kleinanzeigen:3602691245",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3602691245",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/helle-4-zimmer-masionette-wohnung/3602691245-203-8453",
+    "title": "helle 4 Zimmer Masionette Wohnung",
+    "titleTr": "Aydınlık, 4 odalı dubleks daire",
+    "price": "1.750 €",
+    "priceCold": null,
+    "priceWarm": "2.000 €",
+    "facts": "109 m² · 4 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/673eca1e-77f3-4edc-a3af-17d2e9297c6a?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-19T01:46:45.473Z"
   }
 ]
