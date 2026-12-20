@@ -2574,5 +2574,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/67/673eca1e-77f3-4edc-a3af-17d2e9297c6a?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-19T01:46:45.473Z"
+  },
+  {
+    "id": "kleinanzeigen:3603717708",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3603717708",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/3-zimmer-suedbalkon-bad-wc-und-kueche-2026-kernsaniert/3603717708-203-8453",
+    "title": "3½-Zimmer, Südbalkon, Bad, WC und Küche 2026 kernsaniert",
+    "titleTr": "3½ oda, güneye bakan balkon, banyo, tuvalet ve mutfak; 2026 yılında tamamen yenilenmiştir",
+    "price": "1.350 €",
+    "priceCold": null,
+    "priceWarm": "1.610 €",
+    "facts": "85,82 m² · 3,5 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7d/7d0393b7-3870-4b1c-ae0d-699a027d8817?rule=$_59.AUTO",
+    "firstSeenAt": "2026-12-20T15:55:55.181Z"
   }
 ]
