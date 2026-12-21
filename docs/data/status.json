@@ -1,11 +1,11 @@
 {
   "kleinanzeigen": {
-    "lastAttempt": "2026-12-20T15:55:55.181Z",
-    "lastSuccess": "2026-12-20T15:55:55.181Z",
+    "lastAttempt": "2026-12-21T01:41:27.235Z",
+    "lastSuccess": "2026-12-21T01:41:27.235Z",
     "lastError": null
   },
   "immowelt": {
-    "lastAttempt": "2026-12-20T15:57:32.049Z",
+    "lastAttempt": "2026-12-21T01:43:06.085Z",
     "lastSuccess": "2026-09-23T12:21:53.695Z",
     "lastError": "BOT_BLOCKED: Immowelt bot koruması gösterdi (DataDome)"
   },
