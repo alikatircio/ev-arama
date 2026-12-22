@@ -2606,5 +2606,37 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0d/0d978757-c709-429d-85b1-2778989b6ef8?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-21T20:01:44.944Z"
+  },
+  {
+    "id": "kleinanzeigen:3578223184",
+    "site": "kleinanzeigen",
+    "searchId": "s1790098150311",
+    "externalId": "3578223184",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/tauschwohnung-3-zimmer-wohnung-in-stuttgart-plieningen/3578223184-203-9602",
+    "title": "TAUSCHWOHNUNG 3-Zimmer-Wohnung in Stuttgart-Plieningen",
+    "titleTr": "EV DEĞİŞİMİ: Stuttgart-Plieningen'de 3 odalı daire",
+    "price": "760 €",
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "68 m² · 3 Zi.",
+    "location": "70599 Plieningen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/61e88b07-2de1-409d-9679-91c6848829f9?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-22T17:49:21.482Z"
+  },
+  {
+    "id": "kleinanzeigen:3578777370",
+    "site": "kleinanzeigen",
+    "searchId": "s1790098150311",
+    "externalId": "3578777370",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/tauschwohnung-stuttgart-plieningen-4-5-zimmer-wohnung-mit-garten/3578777370-203-9602",
+    "title": "TAUSCHWOHNUNG Stuttgart, Plieningen: 4, 5 Zimmer-Wohnung mit Garten",
+    "titleTr": "EV DEĞİŞİMİ Stuttgart, Plieningen: Bahçeli 4, 5 odalı daire",
+    "price": "880 €",
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "100 m² · 4,5 Zi.",
+    "location": "70599 Plieningen",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/bf/bfe7cea6-cc6a-4e07-9a60-61d302cdfe9b?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-22T17:49:21.482Z"
   }
 ]
