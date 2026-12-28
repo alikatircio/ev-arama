@@ -2654,5 +2654,21 @@
     "location": "70794 Filderstadt",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/50/50d7dd57-7515-4f5e-812d-efd04d04f079?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-24T17:30:51.153Z"
+  },
+  {
+    "id": "kleinanzeigen:3609131490",
+    "site": "kleinanzeigen",
+    "searchId": "s1790097551950",
+    "externalId": "3609131490",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/vierkoepfige-familie-sucht-3-4-zimmer-wohnung-in-leinfelden-echter/3609131490-203-8453",
+    "title": "Vierköpfige Familie sucht 3-4 Zimmer Wohnung in Leinfelden-Echter",
+    "titleTr": "Dört kişilik bir aile, Leinfelden-Echter'de 3-4 odalı bir daire arıyor",
+    "price": null,
+    "priceCold": null,
+    "priceWarm": null,
+    "facts": "80 m² · 3 Zi.",
+    "location": "70771 Leinfelden-Echterdingen",
+    "imageUrl": null,
+    "firstSeenAt": "2026-12-28T02:32:07.811Z"
   }
 ]
