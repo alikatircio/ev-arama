@@ -2670,5 +2670,21 @@
     "location": "70771 Leinfelden-Echterdingen",
     "imageUrl": null,
     "firstSeenAt": "2026-12-28T02:32:07.811Z"
+  },
+  {
+    "id": "kleinanzeigen:3610476628",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3610476628",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/mittwonung/3610476628-203-8892",
+    "title": "Mittwonung",
+    "titleTr": "Ortak daire",
+    "price": "1.700 €",
+    "priceCold": null,
+    "priceWarm": "1.700 €",
+    "facts": "89 m² · 3 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59497fd9-db70-4f90-9fbf-5564eaa56f8d?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-29T18:28:49.873Z"
   }
 ]
