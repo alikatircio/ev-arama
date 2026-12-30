@@ -2686,5 +2686,21 @@
     "location": "70794 Filderstadt",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59497fd9-db70-4f90-9fbf-5564eaa56f8d?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-29T18:28:49.873Z"
+  },
+  {
+    "id": "kleinanzeigen:3611070335",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3611070335",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/schoene-helle-3-5-zimmer-dg-wohnung-mit-loggia-ebk-in-filderstadt/3611070335-203-8892",
+    "title": "Schöne,helle 3,5-Zimmer-DG-Wohnung mit Loggia&EBK in Filderstadt",
+    "titleTr": "Filderstadt'ta, loggia ve açık mutfaklı, güzel ve aydınlık 3,5 odalı çatı katı daire",
+    "price": "1.400 €",
+    "priceCold": null,
+    "priceWarm": "1.550 €",
+    "facts": "89 m² · 3,5 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3f0dca43-d02d-467b-bd58-c5a6d97829b0?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-30T18:15:12.734Z"
   }
 ]
