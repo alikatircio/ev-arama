@@ -2702,5 +2702,21 @@
     "location": "70794 Filderstadt",
     "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3f0dca43-d02d-467b-bd58-c5a6d97829b0?rule=$_2.AUTO",
     "firstSeenAt": "2026-12-30T18:15:12.734Z"
+  },
+  {
+    "id": "kleinanzeigen:3612095040",
+    "site": "kleinanzeigen",
+    "searchId": "s1790094439962",
+    "externalId": "3612095040",
+    "url": "https://www.kleinanzeigen.de/s-anzeige/vollmoeblierte-89-m-wohnung-bonlanden-garage-balkon/3612095040-203-8892",
+    "title": "Vollmöblierte 89 m² Wohnung Bonlanden, Garage & Balkon",
+    "titleTr": "Bonlanden'de 89 m²'lik tam donanımlı daire, garaj ve balkon",
+    "price": "1.850 €",
+    "priceCold": null,
+    "priceWarm": "1.890 €",
+    "facts": "89 m² · 3 Zi.",
+    "location": "70794 Filderstadt",
+    "imageUrl": "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3f7f08cf-5eac-4798-8a97-a053a127524d?rule=$_2.AUTO",
+    "firstSeenAt": "2026-12-31T18:21:31.277Z"
   }
 ]
